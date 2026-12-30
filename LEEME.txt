@@ -1,0 +1,34 @@
+Apuntes de estética — la belleza en el pensamiento griego
+==========================================================
+
+CÓMO USARLO
+Deja index.html, estilo.css, script.js y la carpeta assets juntos
+en una misma carpeta, sin renombrarlos. Abre index.html con doble clic.
+
+CÓMO EDITARLO
+Abre los archivos con Bloc de notas o Visual Studio Code, guarda
+y actualiza el navegador con F5. Si algo se rompe, Ctrl+Z deshace.
+
+GUÍA RÁPIDA (líneas verificadas)
+- Título de la pestaña: index.html línea 8.
+- estilo.css se carga en index.html línea 12.
+- La portada se busca como assets/portada.webp en index.html línea 51;
+  la carpeta assets debe quedar junto a los archivos.
+- script.js se carga en index.html línea 403.
+- Color de fondo: estilo.css línea 3 (--fondo: #e9ece1).
+- Color principal: estilo.css línea 8 (--azul: #1d4e6b, azul egeo).
+- Tamaño de letra: estilo.css línea 14 (--tamano: 1.125rem).
+
+NOTA SOBRE EL TEXTO
+Los apuntes se conservan íntegros; solo se limpió el OCR evidente
+(palabras partidas con «fi», términos griegos deformados, números
+de nota sueltos, «desconfi ado» por desconfiado y «ea general» por
+en general). El párrafo del arte egipcio «sujeto a normas estrictas»
+venía cortado tras Sócrates y quedó en la sección de Platón, sin
+duplicar. Los textos de Platón, de Aristóteles y del arte y su época
+terminan cortados, sin punto final, tal como fueron pegados. Las
+reflexiones conservan su redacción tal cual, solo con acentos y
+espacios evidentes corregidos. En Demócrito y Epicuro se unieron
+las palabras partidas con guion de fin de línea y se quitaron los
+números de nota sueltos 49, 50, 51, 52 y 54; el corte «una res-»
+se conserva tal cual, sin completar.
